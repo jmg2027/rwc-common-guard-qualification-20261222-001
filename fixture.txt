@@ -1,1 +1,1 @@
-fixture-status=safe-v1
+fixture-status=safe-v2
